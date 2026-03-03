@@ -1,2 +1,2 @@
 # SECP1513-01-Technology-and-Information-System
-Compilation of assignments
+Year 1 Semester 1
